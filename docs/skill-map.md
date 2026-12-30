@@ -1,7 +1,8 @@
 # Skill Map — Index Peta Skill Bug Bounty
 
-> 415 skill ter-install, tapi cuma ~15 yang rutin kepakai. File ini = peta: kategori → kapan dipakai → skill mana.
-> Legenda: ★ = terbukti kepakai di live hunt (Des 2026, 15+ targets). Sisanya = depth yang ke-load saat vuln class-nya muncul.
+> **PENTING — ini referensi, bukan isi repo.** File ini adalah index/peta dari library **~415 skill yang ter-install di Hermes instance** (dari backup bounty-archive). Skill-skill yang disebut di sini TIDAK ada di repo ini — satu-satunya skill yang di-bundle di repo adalah `skills/battle-tested-bounty-workflow/`. Pakai file ini sebagai: (1) peta buat manusia — skill mana yang ke-load kapan; (2) panduan pruning library; (3) checklist skill mana yang worth di-bundle ke repo berikutnya.
+>
+> 415 skill ter-install, tapi cuma ~15 yang rutin kepakai. Legenda: ★ = terbukti kepakai di live hunt (Des 2026, 15+ targets). Sisanya = depth yang ke-load saat vuln class-nya muncul.
 
 ## 1. WORKFLOW INTI — yang beneran kepakai tiap sesi
 | Skill | Kapan | Status |
